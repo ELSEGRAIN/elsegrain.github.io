@@ -1,7 +1,7 @@
 [
   {
     "date": "2026-12-15",
-    "title": "Day 01 — Layers and surfaces",
+    "title": "261215",
     "medium": "Art English",
     "summary": "회화의 표면과 중첩을 설명하는 영어",
     "body": "1. Vocabulary — 단어\nsurface /ˈsɜːrfɪs/: 표면\n예문: The surface retains traces of earlier images. 표면에는 이전 이미지의 흔적이 남아 있다.\nlayer /ˈleɪər/: 층\n예문: Each layer partially conceals the one beneath it. 각각의 층은 그 아래의 층을 부분적으로 가린다.\ntrace /treɪs/: 흔적\n예문: A trace of the original image remains visible. 원래 이미지의 흔적이 여전히 보인다.\nfragment /ˈfræɡmənt/: 파편\n예문: The artist combines photographic fragments with painted forms. 작가는 사진 파편과 회화적 형태를 결합한다.\ntexture /ˈtekstʃər/: 질감\n예문: The texture becomes more apparent under direct light. 직접적인 빛 아래에서 질감이 더욱 뚜렷해진다.\n\n2. Expressions — 표현\nbuild up layers: 층을 쌓다\n예문: I build up layers of paint. 나는 물감의 층을 쌓는다.\nleave a trace: 흔적을 남기다\n예문: Removing the paper leaves a trace on the canvas. 종이를 제거하면 캔버스에 흔적이 남는다.\nblur the boundary between A and B: A와 B의 경계를 흐리다\n예문: I blur the boundary between photography and painting. 나는 사진과 회화의 경계를 흐린다.\n\n3. Reading of the Day — 오늘의 독해\nLaura Owens — Whitney Museum of American Art (2017–2018)\n영문 독해 문단 (공식 전시 소개문 기반 학습용 요약, 원문 그대로의 인용이 아님)\nLaura Owens combines traditional painting with screen printing and digital techniques. Her early works explore the relationship between the painted surface and the room in which it is displayed. In her later large-scale paintings, she brings these interests together through experiments with materials and technology.\n한국어 번역\n로라 오웬스는 전통적인 회화에 실크스크린 인쇄와 디지털 기법을 결합한다. 초기 작품에서는 회화의 표면과 작품이 전시되는 공간 사이의 관계를 탐구한다. 이후 대형 회화에서는 재료와 기술에 대한 실험을 통해 이러한 관심사를 결합한다.\n\n4. Original excerpt — 실제 원문 표현\n“how paintings function in a given room”\n회화가 특정 공간에서 어떻게 기능하는가\n\n5. Reading Notes — 독해 해설\ncombine A with B: A와 B를 결합하다.\nin which it is displayed: 작품이 전시되는. 전치사 in과 관계대명사 which가 앞의 room을 수식한다.\nbring A together: 여러 요소를 하나로 결합하다.\nthrough experiments with: ~에 대한 실험을 통해.\n출처: Whitney Museum of American Art, Laura Owens, 전시 기간 2017.11.10–2018.02.26. 개인 작성자 및 게시일은 공식 페이지에서 확인되지 않음.",
@@ -10,6 +10,8 @@
         "title": "Whitney Museum of American Art — Laura Owens (공식 전시 소개문)",
         "url": "https://whitney.org/exhibitions/laura-owens"
       }
-    ]
+    ],
+    "id": "Day 01 — Layers and surfaces",
+    "topic": "Layers and surfaces"
   }
 ]
