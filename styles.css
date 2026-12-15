@@ -32,3 +32,5 @@ header>.row{flex-wrap:nowrap;gap:4px;flex-shrink:0}header>.row>button{white-spac
  .report h2{margin-top:24px}
  .grid{gap:10px}
 }
+
+.vocabulary-list{padding:4px 14px}.vocabulary-row{padding:12px 0}.vocabulary-row+.vocabulary-row{border-top:1px solid var(--line)}.vocabulary-head{display:flex;align-items:center;justify-content:space-between;gap:8px}.vocabulary-head>div{min-width:0;overflow-wrap:anywhere}.vocabulary-head strong{font-size:1.12em}.vocabulary-head button{flex-shrink:0;border:0;padding:4px 10px}.vocabulary-meaning{margin:2px 0 0;line-height:1.5}
