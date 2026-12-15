@@ -2,17 +2,33 @@
   {
     "id": "studio-20261215-01",
     "date": "2026-12-15",
-    "title": "회화와 프로젝션 — 파편의 경계 실험",
-    "summary": "두 화면과 빈 공간의 관계를 비교하는 30분 실기 연구.",
-    "body": "1. 목표\n동일한 이미지 파편이 물리적 화면의 경계에 따라 어떻게 다르게 지각되는지 비교한다.\n\n2. 실험 설계\nA: 두 화면 내부에서만 파편 이동. B: 화면 사이를 가로지르는 이동. C: 경계에서 일부 파편 소거. 동일한 이미지와 속도를 유지하고 경계 처리만 바꾼다.\n\n3. TouchDesigner 구현 원리\nComposite TOP으로 합성하고 Mask TOP 또는 Multiply 방식으로 가시 영역을 제한한다. 최종 Null TOP을 출력 기준으로 둔다. 실제 노드명과 연결은 프로젝트 버전에 따라 확인한다.\n\n4. 기록\n각 조건을 30초 녹화하고 시선 이동, 연결의 인식, 빈 공간의 역할을 기록한다. 기술 효과가 회화적 구성에 기여하는지 판단한다.",
+    "title": "Robert Rauschenberg — 용제 전사와 접촉의 흔적",
+    "summary": "1952–1968년 전사 드로잉과 1962년 Calendar의 실제 제작 과정 및 재료 연구.",
+    "body": "1. 기술의 기원\n라우센버그 재단에 따르면 작가는 1952년 쿠바에서 인쇄 이미지 전사를 실험했다. 초기에는 물을 사용했고 이후 용제를 이용했다. 신문과 잡지의 인쇄 잉크를 다른 지지체로 이동시키는 방식이다.\n\n2. 실제 제작 과정\n인쇄면을 지지체에 맞대고 뒷면을 잉크 없는 펜 등의 도구로 문질러 이미지를 옮겼다. 이후 연필, 수채, 과슈 등의 흔적을 더했다. 원본 종이 자체를 붙이는 콜라주와 구별된다.\n\n3. 표면의 특성\n재단의 보존 연구는 문지르는 선의 밀도에 따라 전사 농도가 달라지고 접촉하지 않은 부분은 공백으로 남는다고 설명한다. 전사상은 좌우 반전되며 원본의 잉크가 일부 남는다. 따라서 손의 움직임이 이미지 전달과 손실에 함께 관여한다.\n\n4. 실제 작품과 재료\nUntitled (1958), Whitney: 종이에 용제 전사, 흑연, 콜라주, 투명·불투명 수채, 오일파스텔. Calendar (1962), Metropolitan Museum: 캔버스에 용제 전사와 혼합재료, 184.8 × 184.8cm. 메트는 이를 작가의 첫 캔버스 전사 사례로 설명한다. Yellow Body (1968), Guggenheim: 종이에 용제 전사, 흑연, 수채, 과슈, 워시.\n\n5. 기술적 전환\n이후 실크스크린은 이미지의 확대와 재사용을 가능하게 했다. 직접 문지르는 전사와 스크린 인쇄는 서로 다른 이미지 전달 방식이다.\n\n6. 자료의 한계와 안전\n역사적 용제 전사와 현대 아크릴 젤 전사는 동일한 기술이 아니다. 정확한 용제 농도, 압력, 작업 시간은 확인 자료에 명시되지 않았다. 인화성 용제를 사용하는 역사적 방법을 실습 지침으로 권장하지 않는다.\n\n7. 원본 자료 관찰\n아래 미술관 작품 페이지에서 실제 도판과 재료 표기를 확인할 수 있다. 보존 연구 PDF는 전사 흔적의 물리적 형성 원리를 설명한다. MoMA 오디오에는 작가 발언과 큐레이터 해설이 포함된다.",
     "sources": [
       {
-        "title": "TouchDesigner 공식 문서",
-        "url": "https://docs.derivative.ca/Composite_TOP"
+        "title": "Robert Rauschenberg Foundation — Transfer Drawings",
+        "url": "https://rauschenbergfoundation.org/art/lightboxes/transfer-drawings"
       },
       {
-        "title": "Null TOP",
-        "url": "https://docs.derivative.ca/Null_TOP"
+        "title": "재단 보존 연구 PDF — Undrinking the River Lethe",
+        "url": "https://www.rauschenbergfoundation.org/sites/default/files/2021-09/Hsu_UndrinkingtheRiverLethe.pdf"
+      },
+      {
+        "title": "Whitney — Untitled (1958)",
+        "url": "https://whitney.org/collection/works/1474"
+      },
+      {
+        "title": "Met — Calendar (1962)",
+        "url": "https://www.metmuseum.org/art/collection/search/857900"
+      },
+      {
+        "title": "Guggenheim — Yellow Body (1968)",
+        "url": "https://www.guggenheim.org/artwork/5201"
+      },
+      {
+        "title": "MoMA — Dante illustrations audio",
+        "url": "https://production-gcp.moma.org/audio/playlist/40/646"
       }
     ]
   }
