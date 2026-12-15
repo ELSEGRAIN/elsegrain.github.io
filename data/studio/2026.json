@@ -1,1 +1,19 @@
-[]
+[
+  {
+    "id": "studio-20261215-01",
+    "date": "2026-12-15",
+    "title": "회화와 프로젝션 — 파편의 경계 실험",
+    "summary": "두 화면과 빈 공간의 관계를 비교하는 30분 실기 연구.",
+    "body": "1. 목표\n동일한 이미지 파편이 물리적 화면의 경계에 따라 어떻게 다르게 지각되는지 비교한다.\n\n2. 실험 설계\nA: 두 화면 내부에서만 파편 이동. B: 화면 사이를 가로지르는 이동. C: 경계에서 일부 파편 소거. 동일한 이미지와 속도를 유지하고 경계 처리만 바꾼다.\n\n3. TouchDesigner 구현 원리\nComposite TOP으로 합성하고 Mask TOP 또는 Multiply 방식으로 가시 영역을 제한한다. 최종 Null TOP을 출력 기준으로 둔다. 실제 노드명과 연결은 프로젝트 버전에 따라 확인한다.\n\n4. 기록\n각 조건을 30초 녹화하고 시선 이동, 연결의 인식, 빈 공간의 역할을 기록한다. 기술 효과가 회화적 구성에 기여하는지 판단한다.",
+    "sources": [
+      {
+        "title": "TouchDesigner 공식 문서",
+        "url": "https://docs.derivative.ca/Composite_TOP"
+      },
+      {
+        "title": "Null TOP",
+        "url": "https://docs.derivative.ca/Null_TOP"
+      }
+    ]
+  }
+]
