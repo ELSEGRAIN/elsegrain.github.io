@@ -1,3 +1,34 @@
 :root{--bg:#f5f3ed;--ink:#252822;--line:#c9ccc1;--muted:#64685f;color-scheme:light}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:var(--size,18px)/1.75 system-ui,sans-serif}body.dark{--bg:#20221f;--ink:#f0eee7;--line:#555950;--muted:#c0c3b9;color-scheme:dark}button,input,select{font:inherit;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:9px 12px;min-height:44px}button,a{cursor:pointer}a{color:inherit;overflow-wrap:anywhere}button[aria-current=true],button[aria-pressed=true]{background:var(--ink);color:var(--bg)}header{display:flex;align-items:center;justify-content:space-between;padding:16px 22px;border-bottom:1px solid var(--line)}.logo{font:bold 30px Georgia,serif;text-decoration:none}main{max-width:920px;margin:auto;padding:24px 22px 110px}h1,h2,h3{font-family:Georgia,serif;font-weight:normal;line-height:1.25}h1{font-size:2.2em;margin:8px 0 24px}h2{font-size:1.5em}h3{font-size:1.25em}small,.muted{color:var(--muted)}nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:var(--bg);border-top:1px solid var(--line);padding:6px 4px calc(6px + env(safe-area-inset-bottom));z-index:5}nav button{flex:1;min-width:0;border:0;font-size:12px;padding:8px 2px}nav span{display:block;font-size:22px;line-height:1.3}.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}.card,article{border:1px solid var(--line);border-radius:12px;padding:18px;margin:12px 0}.grid .card{margin:0}.card h2,.card h3{margin:8px 0}.report{max-width:72ch;margin:auto}.report p{white-space:pre-wrap}.report h2{margin-top:36px}.flash{text-align:center;padding:32px 12px}.flash strong{font-size:1.6em;overflow-wrap:anywhere}.full{width:100%}input[type=search]{width:100%}dialog{background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:12px;max-width:92vw}img{max-width:100%;height:auto}dialog img{max-height:75vh}summary{cursor:pointer;padding:12px 0}:focus-visible{outline:3px solid #81916e;outline-offset:3px}@media(min-width:1000px){nav{top:75px;bottom:0;width:200px;right:auto;flex-direction:column;justify-content:flex-start;border-top:0;border-right:1px solid var(--line);padding:24px 12px;gap:12px}nav button{flex:0;text-align:left;font-size:16px;padding:12px}nav span{display:inline;margin-right:10px}main{margin-left:200px;padding:32px 48px 60px;max-width:1120px}}
 /* Compact header, independent of reading font size */
 header>.row{flex-wrap:nowrap;gap:4px;flex-shrink:0}header>.row>button{white-space:nowrap;font-size:13px;padding:6px 9px;min-height:40px;line-height:1.2}header .logo{white-space:nowrap}@media(max-width:600px){header{padding:8px 12px;gap:8px}header .logo{font-size:25px}header>.row{gap:2px}header>.row>button{font-size:12px;padding:5px 7px;min-height:44px;border:0;background:transparent}}@media(max-width:340px){header .logo{font-size:21px}header>.row>button{padding:5px 4px}}
+
+/* Compact learning card and mobile layout */
+[hidden]{display:none!important}
+.flash{padding:18px 16px;display:flex;flex-direction:column;align-items:center;gap:12px}
+.flash progress{width:100%;height:6px;accent-color:#788574}
+.flash-word{display:flex;align-items:center;justify-content:center;gap:8px;max-width:100%;margin-top:8px}
+.flash-word strong{min-width:0;font-size:1.55em;line-height:1.25}
+.flash-word button{flex-shrink:0;padding:4px 8px;border:0}
+.phonetic{font-size:.85em;overflow-wrap:anywhere}
+.flash-answer{margin:4px 0;font-weight:500}
+.flash-actions,.flash-controls{display:flex;gap:8px;width:100%;justify-content:center}
+.flash-actions button,.flash-controls button{flex:1;min-width:0;font-size:.88em;padding:8px 4px;line-height:1.3}
+.flash-controls{border-top:1px solid var(--line);padding-top:8px}
+.flash-controls button{border:0}
+.flash-controls button:disabled{opacity:.35}
+.item-tools{justify-content:flex-end;margin:0}
+.item-favorite{font-size:22px;line-height:1;padding:6px 12px}
+@media(max-width:999px){
+ main{padding:16px 16px calc(100px + env(safe-area-inset-bottom));overflow-wrap:anywhere}
+ h1{font-size:1.65em;margin:6px 0 12px}
+ h2{font-size:1.3em}
+ main>p{margin:8px 0 12px}
+ .card,article{padding:14px;margin:10px 0}
+ .flash{padding:16px 12px}
+ nav{padding:3px 4px calc(4px + env(safe-area-inset-bottom))}
+ nav button{font-size:12px;line-height:1.25;padding:5px 2px;min-height:48px}
+ nav span:first-child{font-size:21px;line-height:1.1}
+ nav span:last-child{font-size:12px;line-height:1.3;margin-top:3px}
+ .report h2{margin-top:24px}
+ .grid{gap:10px}
+}
