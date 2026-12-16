@@ -43,7 +43,22 @@
         "title": "작품 도판 — 《Untitled》(2015)",
         "url": "https://whitney.org/exhibitions/laura-owens/art"
       }
-    ]
+    ],
+    "legacy_key": "Laura Owens | 로라 오웬스",
+    "id": "artists-2026-12-15-Laura_20Owens_20_7C_20_EB_A1_9C_EB_9D_BC_20_EC_98_A4_EC_9B_AC_EC_8A_A4",
+    "tags": [
+      "회화",
+      "전사",
+      "콜라주",
+      "중첩",
+      "지각",
+      "물질성",
+      "사진",
+      "전시",
+      "미술 비평",
+      "디지털"
+    ],
+    "schema_version": 1
   },
   {
     "id": "artist-2026-12-16-mark-bradford",
@@ -114,6 +129,19 @@
         "title": "작품 도판 — Pickett’s Charge (2017)",
         "url": "https://hirshhorn.si.edu/exhibitions/mark-bradford-picketts-charge"
       }
-    ]
+    ],
+    "tags": [
+      "회화",
+      "몽타주",
+      "콜라주",
+      "소거",
+      "파편화",
+      "신체성",
+      "지표성",
+      "물질성",
+      "설치",
+      "전시"
+    ],
+    "schema_version": 1
   }
 ]
