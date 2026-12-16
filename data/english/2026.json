@@ -49,5 +49,32 @@
       "갤러리"
     ],
     "schema_version": 1
+  },
+  {
+    "id": "english-20261217-01",
+    "date": "2026-12-17",
+    "title": "261217",
+    "topic": "Painterly density and bodily associations",
+    "medium": "Art English",
+    "summary": "회화의 밀도와 신체적 연상을 분석하는 비평 영어.",
+    "body": "1. Vocabulary — 단어\nglobular /ˈɡlɑːbjələr/: 구형의, 둥글게 부풀어 오른\nex) Globular forms interrupt the angular composition. (둥글게 부풀어 오른 형태가 각진 구성을 중단시킨다.)\nviscera /ˈvɪsərə/: 내장, 내부 장기\nex) The painted forms evoke viscera without depicting identifiable organs. (그려진 형태는 식별 가능한 장기를 묘사하지 않으면서 내장을 연상시킨다.)\ngossamer /ˈɡɑːsəmər/: 매우 얇고 섬세한\nex) A gossamer layer of color softens the underlying contours. (매우 얇은 색층이 아래쪽 윤곽을 부드럽게 만든다.)\nvermilion /vərˈmɪliən/: 주홍색\nex) Vermilion accents intensify the contrast with muted greens. (주홍색 강조 부분이 탁한 녹색과의 대비를 강화한다.)\nasphyxiation /əsˌfɪksiˈeɪʃən/: 질식\nex) The crowded composition creates an almost suffocating sensation reminiscent of asphyxiation. (밀집된 구성은 질식을 연상시키는 숨 막힐 듯한 감각을 만들어 낸다.)\n\n2. Expressions — 표현\nevoke rather than depict: 묘사하기보다 연상시키다\nex) The forms evoke bodily sensations rather than depict anatomy. (형태들은 해부학적 구조를 묘사하기보다 신체 감각을 연상시킨다.)\nswitch between A and B: A와 B를 번갈아 사용하다\nex) The painter switches between opaque passages and translucent washes. (화가는 불투명한 부분과 반투명한 색층을 번갈아 사용한다.)\nleave little room for: ~할 여지를 거의 남기지 않다\nex) The dense arrangement leaves little room for visual repose. (밀집된 배치는 시각적으로 쉴 여지를 거의 남기지 않는다.)\nread A in terms of B: A를 B의 관점에서 해석하다\nex) We can read the composition in terms of bodily tension. (우리는 구성을 신체적 긴장의 관점에서 해석할 수 있다.)\n\n3. Reading of the Day — 오늘의 독해\nMax Lakin, Art Gallery Shows to See in December, The New York Times, 2026.12.03. 갤러리 재게시 비평을 바탕으로 작성한 학습용 영어 요약이며 원문 인용이 아니다.\n\nCarney's abstractions invite bodily associations without settling into anatomical representation. The contrast between substantial deposits of paint and delicate washes makes the surface both tactile and visually unstable. Rather than offering the eye a neutral field, the densely organized composition turns the scarcity of open space into a source of tension.\n\n카니의 추상회화는 해부학적 재현으로 확정되지 않으면서 신체적 연상을 유도한다. 두껍게 쌓인 물감과 섬세한 색층의 대비는 표면을 촉각적이면서 시각적으로 불안정하게 만든다. 밀도 높게 조직된 구성은 시선에 중립적인 장을 제공하기보다 열린 공간의 부족을 긴장의 원천으로 전환한다.\n\n4. Original excerpt — 실제 원문\n“Carney switches between thick slathers of paint and gossamer washes”\n카니는 두껍게 바른 물감과 매우 얇은 색층을 번갈아 사용한다.\n\n5. Reading Notes — 독해 해설\nwithout settling into: without 뒤의 동명사는 어떤 결과에 이르지 않는다는 조건을 표현한다.\nboth tactile and visually unstable: both A and B는 두 속성을 병렬적으로 연결한다.\nRather than offering: 문장 앞의 rather than + 동명사는 뒤에 오는 주절의 행위와 대조되는 선택지를 제시한다.\nturn A into B: A를 B로 전환한다. 물리적 조건이 미적 효과로 바뀌는 논증을 설명하기에 유용하다.\n원문은 갤러리에서 재게시한 비평 본문으로 확인했다. 영어 요약과 예문은 학습용으로 새로 작성했다.",
+    "sources": [
+      {
+        "title": "P·P·O·W — To the Bone 공식 전시 및 도판",
+        "url": "https://ppowgallery.com/index.php/exhibitions/grace-carney3"
+      },
+      {
+        "title": "Max Lakin, The New York Times, Art Gallery Shows to See in December, 2026.12.03 (갤러리 재게시)",
+        "url": "https://ppowgallery.com/news/art-gallery-shows-to-see-in-december"
+      }
+    ],
+    "tags": [
+      "회화",
+      "신체성",
+      "물질성",
+      "미술 비평",
+      "전시"
+    ],
+    "schema_version": 1
   }
 ]
