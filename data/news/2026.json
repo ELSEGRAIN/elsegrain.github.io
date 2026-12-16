@@ -1,1 +1,34 @@
-[]
+[
+  {
+    "id": "news-year-in-review-what-did-criticism-mean-in-2026-martin-herbert",
+    "date": "2026-12-11",
+    "publisher": "ArtReview",
+    "title": "2026년 미술 비평은 어떤 의미였는가?",
+    "original_title": "What Did Criticism Mean in 2026?",
+    "url": "https://artreview.com/year-in-review-what-did-criticism-mean-in-2026-martin-herbert/"
+  },
+  {
+    "id": "news-news-simeon-barclay-wins-2026-turner-prize",
+    "date": "2026-12-11",
+    "publisher": "ArtReview",
+    "title": "시메온 바클레이, 2026년 터너상 수상",
+    "original_title": "Simeon Barclay wins 2026 Turner Prize",
+    "url": "https://artreview.com/news-simeon-barclay-wins-2026-turner-prize/"
+  },
+  {
+    "id": "news-prem-sahib-chamber-de-la-warr-pavilion-bexhill-on-sea-review-digby-warde-aldam",
+    "date": "2026-12-14",
+    "publisher": "ArtReview",
+    "title": "프렘 사히브의 오싹한 ‘Chamber’",
+    "original_title": "Prem Sahib’s Shivery ‘Chamber’",
+    "url": "https://artreview.com/prem-sahib-chamber-de-la-warr-pavilion-bexhill-on-sea-review-digby-warde-aldam/"
+  },
+  {
+    "id": "news-the-best-art-shows-around-the-world-in-2026",
+    "date": "2026-12-14",
+    "publisher": "Hyperallergic",
+    "title": "2026년 세계 최고의 미술 전시",
+    "original_title": "The Best Art Shows Around the World in 2026",
+    "url": "https://hyperallergic.com/the-best-art-shows-around-the-world-in-2026/"
+  }
+]
