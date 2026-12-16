@@ -42,6 +42,12 @@
         "title": "작품 도판 — Yellow Body (1968)",
         "url": "https://www.guggenheim.org/artwork/5201"
       }
-    ]
+    ],
+    "tags": [
+      "전사",
+      "콜라주",
+      "물질성"
+    ],
+    "schema_version": 1
   }
 ]
