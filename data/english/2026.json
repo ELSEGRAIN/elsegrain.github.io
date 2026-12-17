@@ -76,5 +76,32 @@
       "전시"
     ],
     "schema_version": 1
+  },
+  {
+    "id": "english-20261218-01",
+    "date": "2026-12-18",
+    "title": "261218",
+    "topic": "Material traces and the ethics of looking",
+    "medium": "Art English",
+    "summary": "안창홍 전시 프리뷰를 바탕으로 물질적 흔적과 관람의 윤리를 논증하는 영어.",
+    "body": "1. Vocabulary — 단어\nrelief /rɪˈliːf/: 부조, 표면에서 돌출된 조각\nex) The relief becomes the subject of a photographic image. (부조는 사진 이미지의 피사체가 된다.)\ntaxidermy /ˈtæksɪdɜːrmi/: 동물 박제술\nex) Taxidermy complicates the distinction between preservation and representation. (박제술은 보존과 재현의 구분을 복잡하게 만든다.)\nphysiological /ˌfɪziəˈlɑːdʒɪkəl/: 생리적인\nex) The painted tears do not document a physiological response. (그려진 눈물은 생리적 반응을 기록하지 않는다.)\nexcavate /ˈekskəveɪt/: 발굴하다, 파내다\nex) The artist excavates forms that have been buried beneath the ground. (작가는 땅 아래 묻혀 있던 형태를 발굴한다.)\nattribute /əˈtrɪbjuːt/: ~의 것으로 돌리다, 귀속시키다\nex) We should not attribute this interpretation to the artist without evidence. (근거 없이 이 해석을 작가의 것으로 돌려서는 안 된다.)\n\n2. Expressions — 표현\nat the margins of: ~의 주변부에\nex) The portraits evoke lives at the margins of historical records. (초상들은 역사 기록의 주변부에 놓인 삶을 환기한다.)\nsit uneasily with: ~와 불편한 긴장 관계에 있다\nex) The title sits uneasily with the disturbing imagery. (제목은 불편한 이미지와 긴장 관계를 이룬다.)\nspeak for: ~을 대변하다\nex) Can an image speak for a subject that cannot respond? (이미지는 응답할 수 없는 대상을 대변할 수 있는가?)\nrather than: ~하기보다는\nex) The painting raises questions rather than providing a definitive answer. (회화는 확정적인 답을 제공하기보다 질문을 제기한다.)\n\n3. Reading of the Day — 오늘의 독해\n학습용 영어 요약 (원문 직접 인용 아님)\nBy enlarging photographs of earlier reliefs and intervening in their surfaces with paint, Ahn brings distinct material histories into a single image. The painted tears on photographs of preserved animals complicate the distinction between documentation and invention. Rather than treating these additions as transparent evidence of suffering, the viewer might ask whose perspective they articulate.\n\n안창홍은 과거 부조의 사진을 확대하고 물감으로 표면에 개입함으로써 서로 다른 물질적 역사를 하나의 이미지에 결합한다. 박제 동물의 사진 위에 그려진 눈물은 기록과 창작의 구분을 복잡하게 만든다. 관람자는 이러한 개입을 고통의 투명한 증거로 받아들이기보다 그것이 누구의 관점을 표현하는지 질문할 수 있다.\n\n4. Original excerpt — 원문 발췌\n“Who, then, speaks for their suffering?”\n그렇다면 누가 그들의 고통을 대변하는가?\n\n5. Reading Notes — 문장 구조\nBy + 동명사: 행위의 수단을 나타낸다. 첫 문장에서 enlarging과 intervening은 병렬 구조다.\nbring A into B: A를 B 안으로 도입하다. 추상적 관계를 설명하는 데도 사용한다.\ncomplicate the distinction between A and B: 두 범주의 구분이 단순하지 않음을 논증하는 비평적 표현이다.\nRather than treating A as B: A를 B로 간주하기보다. treating의 의미상 주어는 주절의 the viewer다.\nwhose perspective they articulate: 간접의문문으로 whose perspective가 articulate의 목적어다. 의문문 어순으로 도치하지 않는다.\nmight ask는 해석의 가능성을 제안하며 확정적 판단을 피한다.\n\n6. Source — 출처\nMUSE ART CHRONICLE, Whose Tears Are These? Ahn Chang Hong, Paradise — Faces and Gazes Hidden Behind the Idea of Paradise, 2026년 11월 4일(갤러리 언론 목록 기준). 개인 필자명 미표기. 갤러리 제공 자료 기반 프리뷰이며 현장 비평이 아니다. 예문과 독해 요약은 학습용으로 새로 작성했다.",
+    "sources": [
+      {
+        "title": "MUSE ART CHRONICLE — Whose Tears Are These? (2026.11.04)",
+        "url": "https://museartchronicle.com/en/ahn-chang-hong-paradise-2026"
+      },
+      {
+        "title": "Arario Gallery — Paradise 공식 전시",
+        "url": "https://www.arariogallery.com/exhibitions/385-ahn-chang-hong-paradise-solo-exhibition/"
+      }
+    ],
+    "tags": [
+      "회화",
+      "사진",
+      "물질성",
+      "미술 비평",
+      "전시"
+    ],
+    "schema_version": 1
   }
 ]
