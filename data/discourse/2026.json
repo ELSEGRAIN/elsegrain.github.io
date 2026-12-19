@@ -29,5 +29,32 @@
     ],
     "schema_version": 1,
     "verification": "partial"
+  },
+  {
+    "id": "discourse-20261219-ai-authorship",
+    "date": "2026-12-19",
+    "title": "생성형 AI 시대의 예술적 행위성과 저자성",
+    "summary": "인간과 알고리즘 사이의 창작 행위성 및 작품 동일성에 관한 2025~2026년 학술 논점의 예비 검토.",
+    "body": "1. 문제 설정\n생성형 AI를 단순한 도구 또는 독립된 공동 창작자로 규정하는 이분법은 제작 과정에서의 선택, 탐색, 평가를 충분히 설명하지 못할 수 있다.\n\n2. 연구 동향\nAnthony Cross의 2025년 학술 논문은 AI와 예술적 탐색의 관계를 논의하는 출발점이다. 2026년 유럽미학회 발표 초록에는 인간과 알고리즘에 분산된 행위성, 생성형 작품의 존재론적 동일성을 다루는 연구가 포함된다.\n\n3. 자료 등급\n학술지 게재 논문과 학술대회 발표 초록은 검증 수준이 다르다. 발표 초록만으로 완성된 논증이나 학계의 합의를 추정할 수 없다.\n\n4. 남은 질문\n저자성은 최종 결과물의 산출에만 귀속되는가, 아니면 선택과 거부, 수정과 평가의 연속된 판단에도 귀속되는가. 이 질문을 회화 제작과 비교하되 모든 매체에 동일한 기준을 적용하지 않는다.",
+    "sources": [
+      {
+        "title": "Anthony Cross — British Journal of Aesthetics",
+        "url": "https://doi.org/10.1093/aesthj/ayae055"
+      },
+      {
+        "title": "European Society for Aesthetics — 2026 Book of Abstracts",
+        "url": "https://www.eurosa.org/esa-2026-book-of-abstracts/"
+      }
+    ],
+    "tags": [
+      "미학",
+      "인공지능",
+      "저자성",
+      "창작",
+      "미술 비평",
+      "학술 담론"
+    ],
+    "schema_version": 1,
+    "verification": "partial"
   }
 ]
