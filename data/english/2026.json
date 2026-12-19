@@ -103,5 +103,32 @@
       "전시"
     ],
     "schema_version": 1
+  },
+  {
+    "id": "english-20261219-01",
+    "date": "2026-12-19",
+    "title": "261219",
+    "topic": "Landscape as a cultural construct",
+    "medium": "Art English",
+    "summary": "수자 라인하르트 전시를 통해 풍경의 문화적 구성과 익숙함·낯섦을 설명하는 영어 표현.",
+    "body": "1. 핵심 어휘\nidyllic /aɪˈdɪlɪk/: 목가적인\npictorial /pɪkˈtɔːriəl/: 회화적인\npastoral /ˈpæstərəl/: 전원적인\nmonumental /ˌmɑːnjəˈmentəl/: 기념비적인\nmanicured /ˈmænɪkjʊrd/: 인위적으로 정돈된\n\n2. 독해 문단 — 전시 자료 기반 학습용 재서술\nRather than treating landscape as a transparent representation of nature, Reinhardt approaches it as a culturally mediated construction. The apparent tranquillity of her paintings conceals a tension between familiar visual conventions and an unsettling sense of artificiality.\n\n3. 번역\n라인하르트는 풍경을 자연의 투명한 재현으로 다루기보다 문화적으로 매개된 구성물로 접근한다. 회화에 나타나는 평온함은 익숙한 시각적 관습과 불안한 인공성 사이의 긴장을 감춘다.\n\n4. 연습\nHow does a familiar landscape become strange through painting? 익숙한 풍경은 회화를 통해 어떻게 낯설어지는가?",
+    "sources": [
+      {
+        "title": "Gallery JJ — Susa Reinhardt",
+        "url": "https://www.galleryjj.org/project-53-susa-reinhardt?lang=en"
+      },
+      {
+        "title": "Kiaf SEOUL — English reference",
+        "url": "https://kiaf.org/en/insights/64339"
+      }
+    ],
+    "tags": [
+      "영어",
+      "회화",
+      "풍경",
+      "전시",
+      "미술 비평"
+    ],
+    "schema_version": 1
   }
 ]
