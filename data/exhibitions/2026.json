@@ -193,5 +193,33 @@
       "미술 비평"
     ],
     "schema_version": 1
+  },
+  {
+    "id": "exhibitions-20261219-susa-reinhardt",
+    "date": "2026-12-19",
+    "title": "Susa Reinhardt — More Familiar and Much Stranger",
+    "country": "독일 / 대한민국 전시",
+    "medium": "회화, 드로잉, 종이 콜라주",
+    "summary": "풍경의 익숙함과 낯섦, 기억과 관찰의 재구성에 관한 갤러리JJ 전시의 예비 연구.",
+    "body": "1. 전시 개요\n수자 라인하르트의 《More Familiar and Much Stranger》는 서울 갤러리JJ에서 2026년 12월 4일부터 2027년 1월 16일까지 개최되는 전시로 소개됐다.\n\n2. 회화적 관찰\n풍경은 자연을 투명하게 복제하는 장면이 아니라 기억, 시각적 관습, 색면 구성과 콜라주를 통해 재구성된 장면으로 검토할 수 있다. 목가적 외관과 인공적인 공간감 사이의 긴장이 중요한 분석 질문이다.\n\n3. 연구 상태\n공식 전시 소개를 바탕으로 한 1차 기록이다. 개별 작품의 재료, 크기, 제작 연도와 독립 비평의 비교는 후속 검증이 필요하다.",
+    "sources": [
+      {
+        "title": "공식 전시 및 작품 도판 — Gallery JJ",
+        "url": "https://www.galleryjj.org/project-53-susa-reinhardt?lang=en"
+      },
+      {
+        "title": "Kiaf SEOUL — Susa Reinhardt 관련 영문 자료",
+        "url": "https://kiaf.org/en/insights/64339"
+      }
+    ],
+    "tags": [
+      "전시",
+      "회화",
+      "풍경",
+      "콜라주",
+      "기억",
+      "낯섦"
+    ],
+    "schema_version": 1
   }
 ]
