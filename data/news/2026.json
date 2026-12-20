@@ -49,5 +49,120 @@
       "전시"
     ],
     "schema_version": 1
+  },
+  {
+    "id": "news-sothebys-posts-best-ever-sales-total-of-97bn-for-2026",
+    "date": "2026-12-17",
+    "publisher": "The Art Newspaper",
+    "title": "소더비, 연간 거래액 97억 달러로 역대 최고 전망",
+    "original_title": "Sotheby’s posts best-ever annual sales total of $9.7bn",
+    "url": "https://www.theartnewspaper.com/2026/12/17/sothebys-posts-best-ever-sales-total-of-97bn-for-2026",
+    "summary": "전년 대비 36% 증가한 거래액을 전망했으나 부동산 거래액도 포함되어 있다. 순수미술 경매액은 49억 달러로, 전체 거래액의 증가를 미술시장 전반의 회복으로 해석하는 데에는 주의가 필요하다.",
+    "tags": [
+      "미술시장",
+      "경매",
+      "소더비",
+      "거래액",
+      "시장 분석"
+    ],
+    "schema_version": 1,
+    "sources": [
+      {
+        "title": "Sotheby’s posts best-ever annual sales total of $9.7bn",
+        "url": "https://www.theartnewspaper.com/2026/12/17/sothebys-posts-best-ever-sales-total-of-97bn-for-2026"
+      }
+    ]
+  },
+  {
+    "id": "news-five-years-of-m-museum-changed-hong-kongs-art-scene",
+    "date": "2026-12-16",
+    "publisher": "The Art Newspaper",
+    "title": "M+ 개관 5년, 홍콩 미술계의 변화와 향후 방향",
+    "original_title": "Five years of M+: how the museum has changed Hong Kong’s art scene and what is coming next",
+    "url": "https://www.theartnewspaper.com/2026/12/16/five-years-of-m-museum-changed-hong-kongs-art-scene",
+    "summary": "최근 연간 관람객 260만~280만 명을 기록한 M+의 성장과 국제 순회전시, 영화 복원 사업을 조명한다. 지역 문화기관의 국제적 영향력 확대와 재정적 자립이라는 과제를 함께 살펴볼 수 있다.",
+    "tags": [
+      "미술관",
+      "홍콩",
+      "M+",
+      "전시",
+      "문화정책"
+    ],
+    "schema_version": 1,
+    "sources": [
+      {
+        "title": "Five years of M+: how the museum has changed Hong Kong’s art scene and what is coming next",
+        "url": "https://www.theartnewspaper.com/2026/12/16/five-years-of-m-museum-changed-hong-kongs-art-scene"
+      }
+    ]
+  },
+  {
+    "id": "news-nyc-is-losing-its-artists-a-new-report-has-solutions",
+    "date": "2026-12-16",
+    "publisher": "Hyperallergic",
+    "title": "뉴욕을 떠나는 예술가들, 새로운 보고서가 제시한 해법",
+    "original_title": "NYC Is Losing Its Artists. A New Report Has Solutions",
+    "url": "https://hyperallergic.com/nyc-is-losing-its-artists-a-new-report-has-solutions/",
+    "summary": "2019~2024년 뉴욕의 시각·공연 예술가 수가 4.4% 감소했다. 도시정책 연구기관은 예술가를 위한 주거 공급 확대를 제안하며 창작 활동의 지속 가능성을 개인의 문제가 아닌 도시 정책의 문제로 다룬다.",
+    "tags": [
+      "뉴욕",
+      "예술가 지원",
+      "문화정책",
+      "주거",
+      "창작 환경"
+    ],
+    "schema_version": 1,
+    "sources": [
+      {
+        "title": "NYC Is Losing Its Artists. A New Report Has Solutions",
+        "url": "https://hyperallergic.com/nyc-is-losing-its-artists-a-new-report-has-solutions/"
+      }
+    ]
+  },
+  {
+    "id": "news-how-artists-have-used-medical-imaging-to-render-themselves-visible",
+    "date": "2026-12-14",
+    "publisher": "Hyperallergic",
+    "title": "예술가들은 의료 영상으로 어떻게 자신을 가시화했는가",
+    "original_title": "How Artists Have Used Medical Imaging to Render Themselves Visible",
+    "url": "https://hyperallergic.com/how-artists-have-used-medical-imaging-to-render-themselves-visible/",
+    "summary": "《Overexposed: Art, Technology, and the Body》 전시 비평으로, 의료 영상이 신체에 대한 해석 권한을 어떻게 형성하는지 검토한다. 기계적 이미지의 객관성과 재현의 권력 관계에 주목한다. 로그인 제한으로 공개 본문만 확인했다.",
+    "tags": [
+      "미술 비평",
+      "전시",
+      "신체",
+      "의료 영상",
+      "재현"
+    ],
+    "schema_version": 1,
+    "sources": [
+      {
+        "title": "How Artists Have Used Medical Imaging to Render Themselves Visible",
+        "url": "https://hyperallergic.com/how-artists-have-used-medical-imaging-to-render-themselves-visible/"
+      }
+    ]
+  },
+  {
+    "id": "news-christian-extremists-vandalize-lubaina-himid-and-magda-stawarska-installation-in-paris",
+    "date": "2026-12-14",
+    "publisher": "Hyperallergic",
+    "title": "기독교 극단주의 단체, 파리의 루바이나 히미드·마그다 스타바르스카 설치작품 훼손",
+    "original_title": "Christian Extremists Vandalize Lubaina Himid and Magda Stawarska Installation in Paris",
+    "url": "https://hyperallergic.com/christian-extremists-vandalize-lubaina-himid-and-magda-stawarska-installation-in-paris/",
+    "summary": "역사적 병원 예배당에 설치된 두 작가의 공동작품이 훼손된 후 복구됐다고 보도했다. 과거 병원에 수용된 여성들의 경험을 다룬 작품으로, 장소특정적 예술과 표현의 자유에 관한 쟁점을 드러낸다. 로그인 제한으로 공개 본문만 확인했다.",
+    "tags": [
+      "설치",
+      "파리",
+      "표현의 자유",
+      "장소특정적 미술",
+      "작품 훼손"
+    ],
+    "schema_version": 1,
+    "sources": [
+      {
+        "title": "Christian Extremists Vandalize Lubaina Himid and Magda Stawarska Installation in Paris",
+        "url": "https://hyperallergic.com/christian-extremists-vandalize-lubaina-himid-and-magda-stawarska-installation-in-paris/"
+      }
+    ]
   }
 ]
