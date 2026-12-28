@@ -164,5 +164,109 @@
         "url": "https://hyperallergic.com/christian-extremists-vandalize-lubaina-himid-and-magda-stawarska-installation-in-paris/"
       }
     ]
+  },
+  {
+    "id": "news-20261223-jfk-terminal6-public-art",
+    "date": "2026-12-23",
+    "publisher": "The Art Newspaper",
+    "original_title": "Big-name art projects land at New York’s new $4.2bn airport terminal",
+    "title": "뉴욕 JFK 공항 제6터미널에 양혜규 등 대형 공공미술 설치",
+    "url": "https://www.theartnewspaper.com/2026/12/23/big-name-art-projects-land-at-new-yorks-new-42bn-airport-terminal",
+    "summary": "JFK 제6터미널의 공공미술 프로그램에는 양혜규의 블라인드와 금속 방울을 이용한 천장 설치, 테레시타 페르난데스의 반사형 캐노피 등이 포함된다. Public Art Fund의 작품 기록을 대조하면 빛과 이동에 따라 달라지는 조형이 공항을 통과하는 일상적 경험에 개입한다는 점을 확인할 수 있다.",
+    "tags": [
+      "공공미술",
+      "설치",
+      "양혜규",
+      "공항",
+      "뉴욕"
+    ],
+    "sources": [
+      {
+        "title": "기사 원문",
+        "url": "https://www.theartnewspaper.com/2026/12/23/big-name-art-projects-land-at-new-yorks-new-42bn-airport-terminal"
+      },
+      {
+        "title": "작품 도판 — Haegue Yang, Kaleidoscopic Voyager, Public Art Fund",
+        "url": "https://www.publicartfund.org/exhibitions/view/jfk-terminal-6/haegue-yang-kaleidoscopic-voyager/"
+      },
+      {
+        "title": "작품 도판 — Teresita Fernández, Blue Skies, Public Art Fund",
+        "url": "https://www.publicartfund.org/exhibitions/view/jfk-terminal-6/teresita-fernandez-blue-skies/"
+      }
+    ],
+    "schema_version": 1
+  },
+  {
+    "id": "news-20261222-vancouver-artist-studios",
+    "date": "2026-12-22",
+    "publisher": "The Art Newspaper",
+    "original_title": "More than 80 artists face eviction as former Vancouver motel converted to studios is to be demolished",
+    "title": "밴쿠버 옛 모텔 창작공간 철거 예정, 80여 작가 작업실 이전 위기",
+    "url": "https://www.theartnewspaper.com/2026/12/22/vancouver-city-centre-motor-hotel-artists-studios-demolition",
+    "summary": "주거시설 개발에 따라 기존 저렴한 예술가 작업실의 이용자들이 2027년 1월 말까지 공간을 비워야 한다는 보도가 나왔다. 시설 운영자는 해당 장소를 유휴 부동산을 활용한 창작공간 모델로 설명해 왔다. 임시 작업실 공급과 장기적으로 감당 가능한 작업환경의 확보가 서로 다른 과제임을 보여 주는 사례다.",
+    "tags": [
+      "창작공간",
+      "예술인",
+      "도시재개발",
+      "캐나다",
+      "작업실"
+    ],
+    "sources": [
+      {
+        "title": "기사 원문",
+        "url": "https://www.theartnewspaper.com/2026/12/22/vancouver-city-centre-motor-hotel-artists-studios-demolition"
+      },
+      {
+        "title": "The Narrow Group — 창작공간 운영 및 개요",
+        "url": "https://narrowgroup.ca/project/city-centre-artist-lodge/"
+      }
+    ],
+    "schema_version": 1
+  },
+  {
+    "id": "news-20261222-nice-mamac-reopening",
+    "date": "2026-12-22",
+    "publisher": "The Art Newspaper",
+    "original_title": "Nice’s contemporary art museum reopens following controversial redevelopment",
+    "title": "니스 현대미술관 MAMAC, 장기 폐관 이후 부분 재개관",
+    "url": "https://www.theartnewspaper.com/2026/12/22/nices-contemporary-art-museum-reopens-following-controversial-redevelopment",
+    "summary": "12월 22일 MAMAC의 부분 재개관을 앞두고 조명과 환경제어 장치가 조정되고 소장품을 여섯 주제로 재구성했다는 보도가 나왔다. 재개관 일정에 대한 보존 및 접근성 우려도 함께 소개되었다. 전시 기획의 변화와 건물 개보수의 완결 여부는 구분해야 한다.",
+    "tags": [
+      "미술관",
+      "프랑스",
+      "소장품 전시",
+      "보존",
+      "접근성"
+    ],
+    "sources": [
+      {
+        "title": "기사 원문",
+        "url": "https://www.theartnewspaper.com/2026/12/22/nices-contemporary-art-museum-reopens-following-controversial-redevelopment"
+      }
+    ],
+    "schema_version": 1
+  },
+  {
+    "id": "news-20261223-artreview-exhibition",
+    "date": "2026-12-23",
+    "publisher": "ArtReview",
+    "original_title": "What Did an ‘Exhibition’ Mean in 2026?",
+    "title": "2026년 전시의 의미 — AI, 제도, 소유권에 대한 연말 비평",
+    "url": "https://artreview.com/year-in-review-what-did-an-exhibition-mean-in-2026-antonia-majaca/",
+    "summary": "안토니아 마야차는 베니스 비엔날레와 뉴욕 전시 사례를 통해 영적 체험의 형식과 AI의 관계를 비판적으로 검토한다. 기술을 둘러싼 신비화가 예술 기관과 자본의 소유 관계를 감춘다는 글쓴이의 논점을 제시한 비평문이며, 개별 전시의 사실만을 보도하는 뉴스는 아니다.",
+    "tags": [
+      "AI",
+      "전시",
+      "미술 비평",
+      "제도",
+      "소유권"
+    ],
+    "sources": [
+      {
+        "title": "Antonia Majaca — 기사 원문",
+        "url": "https://artreview.com/year-in-review-what-did-an-exhibition-mean-in-2026-antonia-majaca/"
+      }
+    ],
+    "schema_version": 1
   }
 ]
